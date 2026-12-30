@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+}
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.highlight {
+    color: teal;
+    background-color: lightyellow;
+}
